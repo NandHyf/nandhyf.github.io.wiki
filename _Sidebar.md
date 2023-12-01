@@ -1,1 +1,0 @@
-[Place to Blog](https://github.com/NandHyf/nandhyf.github.io/wiki/Blog)
